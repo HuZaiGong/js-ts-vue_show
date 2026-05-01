@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <title>Vue 动效演示</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/demos.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-orb"></div><div class="ambient-orb"></div><div class="ambient-orb"></div>
+  </div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <div class="nav-logo">JS · TS · Vue</div>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">首页</a>
+      <a class="nav-link" href="compare.html">语言对比</a>
+      <a class="nav-link" href="demos-js.html">JS</a>
+      <a class="nav-link" href="demos-ts.html">TS</a>
+      <a class="nav-link" href="demos-vue.html">Vue</a>
+    </div>
+  </nav>
+
+  <div class="page">
+    <div class="page-header">
+      <h1 style="color:var(--vue)">Vue 动效演示</h1>
+      <p>响应式系统、组件通信、虚拟 DOM — 3 种 Canvas 动画</p>
+    </div>
+
+    <div class="demo-tabs">
+      <button class="demo-btn active" data-demo="graph">组件依赖图</button>
+      <button class="demo-btn" data-demo="reactive">响应式信号</button>
+      <button class="demo-btn" data-demo="vdom">虚拟 DOM Diff</button>
+    </div>
+
+    <div class="stage">
+      <div class="demo-card glass visible" id="card-demo">
+        <div class="demo-card-header">
+          <div class="demo-card-title" id="demoTitle"></div>
+          <div class="demo-card-desc" id="demoDesc"></div>
+        </div>
+        <div class="demo-area" id="demoArea"><canvas id="mainCanvas"></canvas></div>
+        <div class="code-badge" id="codeBadge"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>JS / TS / Vue — 纯前端实现，零依赖</footer>
+  <script src="js/common.js"></script>
+  <script src="js/demos/engine.js"></script>
+  <script src="js/demos/vue-graph.js"></script>
+  <script src="js/demos/vue-reactive.js"></script>
+  <script src="js/demos/vue-vdom.js"></script>
+  <script>DemoEngine.boot();</script>
+</body>
+</html>

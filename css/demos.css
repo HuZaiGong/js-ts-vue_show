@@ -1,0 +1,120 @@
+/* ============================================
+   Demos Page: Tabs / Canvas / Controls
+   Performance: contain on independent sections
+   ============================================ */
+
+.page { padding-top: 72px }
+
+.page-header {
+  text-align: center;
+  padding: 50px 24px 20px;
+  position: relative; z-index: 2;
+}
+
+.page-header h1 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 700; letter-spacing: -.02em; color: #f5f5f7;
+}
+
+.page-header p {
+  margin-top: 12px; color: rgba(255,255,255,.4); font-size: 1rem;
+}
+
+/* ===== Language Tabs ===== */
+.lang-tabs {
+  position: relative; z-index: 2;
+  display: flex; justify-content: center; padding: 0 24px 16px;
+}
+
+.lang-group {
+  display: inline-flex;
+  background: var(--glass-bg); border: 1px solid var(--glass-border);
+  border-radius: 14px; padding: 4px;
+  contain: layout style;
+}
+
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .lang-group { backdrop-filter: blur(var(--glass-blur)); -webkit-backdrop-filter: blur(var(--glass-blur)) }
+}
+
+.lang-btn {
+  padding: 10px 28px; border: none; border-radius: 10px;
+  font-size: .9rem; font-weight: 600; font-family: inherit;
+  cursor: pointer; color: rgba(255,255,255,.4);
+  background: transparent;
+  transition: color .3s var(--ease), background .3s var(--ease), box-shadow .3s var(--ease);
+  white-space: nowrap;
+}
+
+.lang-btn:hover { color: rgba(255,255,255,.7) }
+.lang-btn.active {
+  color: #fff; background: rgba(255,255,255,.1);
+  box-shadow: 0 1px 4px rgba(0,0,0,.2), inset 0 1px 0 rgba(255,255,255,.06);
+}
+
+/* ===== Demo Sub-Tabs ===== */
+.demo-tabs {
+  position: relative; z-index: 2;
+  display: flex; justify-content: center; flex-wrap: wrap; gap: 8px;
+  padding: 0 24px 24px;
+  contain: layout style;
+}
+
+.demo-tabs.hidden { display: none }
+
+.demo-btn {
+  padding: 7px 18px;
+  border: 1px solid rgba(255,255,255,.08); border-radius: 20px;
+  font-size: .8rem; font-weight: 500; font-family: inherit;
+  cursor: pointer; color: rgba(255,255,255,.35);
+  background: rgba(255,255,255,.03);
+  transition: color .25s var(--ease), border-color .25s var(--ease), background .25s var(--ease);
+  white-space: nowrap;
+}
+
+.demo-btn:hover { color: rgba(255,255,255,.6); border-color: rgba(255,255,255,.15) }
+.demo-btn.active {
+  color: #fff; border-color: rgba(255,255,255,.2);
+  background: rgba(255,255,255,.08);
+}
+
+/* ===== Demo Card ===== */
+.stage {
+  position: relative; z-index: 2;
+  max-width: 860px; margin: 0 auto; padding: 0 24px;
+}
+
+.demo-card {
+  display: none; padding: 36px; border-radius: var(--radius-lg);
+}
+
+.demo-card.visible { display: block }
+
+.demo-card-header { margin-bottom: 24px }
+
+.demo-card-title {
+  font-size: 1.3rem; font-weight: 650;
+  letter-spacing: -.01em; margin-bottom: 6px;
+}
+
+.demo-card-desc {
+  color: rgba(255,255,255,.38); font-size: .88rem; line-height: 1.5;
+}
+
+.demo-area {
+  height: 300px; display: flex;
+  align-items: center; justify-content: center;
+  position: relative; border-radius: var(--radius-md); overflow: hidden;
+  /* Canvas container: strict containment */
+  contain: strict;
+}
+
+.demo-area canvas {
+  display: block; width: 100%; height: 100%;
+}
+
+@media (max-width: 640px) {
+  .demo-card { padding: 24px 18px }
+  .lang-btn { padding: 8px 18px; font-size: .82rem }
+  .demo-area { height: 240px }
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="探索 JavaScript、TypeScript 和 Vue 的核心特性，通过交互式动效直观感受">
+  <title>JS / TS / Vue — 动效展示</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-orb"></div>
+    <div class="ambient-orb"></div>
+    <div class="ambient-orb"></div>
+  </div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <div class="nav-logo">JS · TS · Vue</div>
+    <div class="nav-links">
+      <a class="nav-link active" href="index.html">首页</a>
+      <a class="nav-link" href="compare.html">语言对比</a>
+      <a class="nav-link" href="demos-js.html">JS</a>
+      <a class="nav-link" href="demos-ts.html">TS</a>
+      <a class="nav-link" href="demos-vue.html">Vue</a>
+    </div>
+  </nav>
+
+  <div class="page">
+    <section class="hero">
+      <h1>JavaScript · TypeScript · Vue</h1>
+      <p>探索三种最流行的前端语言与框架，通过交互式动效直观感受它们的核心特性</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="demos-js.html">查看动效演示</a>
+        <a class="btn btn-ghost" href="compare.html">语言对比</a>
+      </div>
+    </section>
+
+    <section class="features" content-visibility="auto" contains-intrinsic-size="auto 400px">
+      <div class="feature-card glass">
+        <div class="feature-icon">⚡</div>
+        <h3>JavaScript</h3>
+        <p>动态类型、事件驱动、函数式与面向对象并存。浏览器原生语言，一切的基石。从 DOM 操作到异步编程，JS 无处不在。</p>
+      </div>
+      <div class="feature-card glass">
+        <div class="feature-icon">🔷</div>
+        <h3>TypeScript</h3>
+        <p>JS 的超集，为 JavaScript 添加静态类型检查。泛型、接口、枚举让大型项目更安全，开发体验倍增。</p>
+      </div>
+      <div class="feature-card glass">
+        <div class="feature-icon">💚</div>
+        <h3>Vue.js</h3>
+        <p>渐进式前端框架，响应式数据绑定与组合式 API。轻量灵活、上手即用，从小项目到大型应用都能胜任。</p>
+      </div>
+    </section>
+  </div>
+
+  <footer>JS / TS / Vue — 纯前端实现，零依赖</footer>
+  <script src="js/common.js"></script>
+</body>
+</html>

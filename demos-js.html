@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <title>JavaScript 动效演示</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/demos.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-orb"></div><div class="ambient-orb"></div><div class="ambient-orb"></div>
+  </div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <div class="nav-logo">JS · TS · Vue</div>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">首页</a>
+      <a class="nav-link" href="compare.html">语言对比</a>
+      <a class="nav-link" href="demos-js.html">JS</a>
+      <a class="nav-link" href="demos-ts.html">TS</a>
+      <a class="nav-link" href="demos-vue.html">Vue</a>
+    </div>
+  </nav>
+
+  <div class="page">
+    <div class="page-header">
+      <h1 style="color:var(--js)">JavaScript 动效演示</h1>
+      <p>事件驱动、动态渲染、物理模拟 — 4 种 Canvas 动画</p>
+    </div>
+
+    <div class="demo-tabs">
+      <button class="demo-btn active" data-demo="particles">粒子爆炸</button>
+      <button class="demo-btn" data-demo="bouncing">弹性小球</button>
+      <button class="demo-btn" data-demo="starfield">星空连线</button>
+      <button class="demo-btn" data-demo="wave">正弦波纹</button>
+    </div>
+
+    <div class="stage">
+      <div class="demo-card glass visible" id="card-demo">
+        <div class="demo-card-header">
+          <div class="demo-card-title" id="demoTitle"></div>
+          <div class="demo-card-desc" id="demoDesc"></div>
+        </div>
+        <div class="demo-area" id="demoArea"><canvas id="mainCanvas"></canvas></div>
+        <div class="code-badge" id="codeBadge"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>JS / TS / Vue — 纯前端实现，零依赖</footer>
+  <script src="js/common.js"></script>
+  <script src="js/demos/engine.js"></script>
+  <script src="js/demos/js-particles.js"></script>
+  <script src="js/demos/js-bouncing.js"></script>
+  <script src="js/demos/js-starfield.js"></script>
+  <script src="js/demos/js-wave.js"></script>
+  <script>DemoEngine.boot();</script>
+</body>
+</html>

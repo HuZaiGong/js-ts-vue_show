@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="从类型系统到生态系统，全面了解 JavaScript、TypeScript 和 Vue 的异同">
+  <title>语言对比 — JS / TS / Vue</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/compare.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-orb"></div>
+    <div class="ambient-orb"></div>
+    <div class="ambient-orb"></div>
+  </div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <div class="nav-logo">JS · TS · Vue</div>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">首页</a>
+      <a class="nav-link active" href="compare.html">语言对比</a>
+      <a class="nav-link" href="demos-js.html">JS</a>
+      <a class="nav-link" href="demos-ts.html">TS</a>
+      <a class="nav-link" href="demos-vue.html">Vue</a>
+    </div>
+  </nav>
+
+  <div class="page">
+    <div class="page-header">
+      <h1>三种语言的介绍与对比</h1>
+      <p>从类型系统到生态系统，全面了解 JavaScript、TypeScript 和 Vue 的异同</p>
+    </div>
+
+    <div class="table-wrap" content-visibility="auto" contains-intrinsic-size="auto 500px">
+      <table class="compare-table">
+        <thead>
+          <tr><th>维度</th><th>JavaScript</th><th>TypeScript</th><th>Vue.js</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>类型</td><td>编程语言</td><td>编程语言（JS 超集）</td><td>前端框架</td></tr>
+          <tr><td>类型系统</td><td>动态类型</td><td>静态类型 + 类型推断</td><td>基于 JS/TS</td></tr>
+          <tr><td>范式</td><td>多范式（函数式、OOP）</td><td>多范式 + 类型安全</td><td>声明式、组件化</td></tr>
+          <tr><td>运行环境</td><td>浏览器 / Node.js</td><td>编译为 JS 后运行</td><td>浏览器</td></tr>
+          <tr><td>学习曲线</td><td>低</td><td>中</td><td>低 ~ 中</td></tr>
+          <tr><td>适合场景</td><td>脚本、小型项目、快速原型</td><td>大型项目、团队协作</td><td>SPA、中大型应用</td></tr>
+          <tr><td>核心优势</td><td>灵活性、无编译步骤</td><td>类型安全、IDE 支持</td><td>响应式、渐进式</td></tr>
+          <tr><td>包管理</td><td>npm / yarn / pnpm</td><td>npm / yarn / pnpm</td><td>npm / yarn / pnpm</td></tr>
+          <tr><td>首次发布</td><td>1995</td><td>2012</td><td>2014</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="detail-section">
+      <div class="detail-card glass">
+        <div class="detail-left">
+          <h2>JavaScript</h2>
+          <p>JavaScript 是 Web 的基石语言，由 Brendan Eich 在 1995 年用 10 天时间创造。它是一种解释型、多范式的脚本语言，支持事件驱动、函数式和面向对象编程风格。如今 JS 已经从浏览器走向服务器端（Node.js）、桌面应用（Electron）、移动端（React Native）等各个平台。</p>
+          <div class="tag-row">
+            <span class="tag">动态类型</span><span class="tag">原型链</span><span class="tag">闭包</span>
+            <span class="tag">事件循环</span><span class="tag">ES Modules</span><span class="tag">Promise / async</span>
+          </div>
+        </div>
+        <div class="detail-right">
+          <div class="stat"><div class="stat-label">类型系统</div><div class="stat-value">动态，运行时检查</div></div>
+          <div class="stat"><div class="stat-label">编译步骤</div><div class="stat-value">无需编译，直接执行</div></div>
+          <div class="stat"><div class="stat-label">典型框架</div><div class="stat-value">React, Vue, Angular, Svelte</div></div>
+          <div class="stat"><div class="stat-label">包管理器</div><div class="stat-value">npm（全球最大包仓库）</div></div>
+          <div class="stat"><div class="stat-label">代码组织</div><div class="stat-value">ES Modules / CommonJS</div></div>
+        </div>
+      </div>
+
+      <div class="detail-card glass">
+        <div class="detail-left">
+          <h2>TypeScript</h2>
+          <p>TypeScript 由微软开发，是 JavaScript 的严格超集，添加了可选的静态类型和基于类的面向对象编程。它在编译时进行类型检查，编译产物为纯 JavaScript 代码。TypeScript 的类型系统支持泛型、联合类型、交叉类型、条件类型等高级特性，让开发者在编写阶段就能发现大量潜在错误。</p>
+          <div class="tag-row">
+            <span class="tag">静态类型</span><span class="tag">泛型</span><span class="tag">接口</span>
+            <span class="tag">枚举</span><span class="tag">类型推断</span><span class="tag">装饰器</span>
+          </div>
+        </div>
+        <div class="detail-right">
+          <div class="stat"><div class="stat-label">类型系统</div><div class="stat-value">静态类型，编译时检查</div></div>
+          <div class="stat"><div class="stat-label">编译步骤</div><div class="stat-value">tsc 编译为 JS</div></div>
+          <div class="stat"><div class="stat-label">IDE 支持</div><div class="stat-value">自动补全、重构、跳转</div></div>
+          <div class="stat"><div class="stat-label">渐进采用</div><div class="stat-value">可从 JS 逐步迁移</div></div>
+          <div class="stat"><div class="stat-label">生态兼容</div><div class="stat-value">直接使用 JS 库 + @types</div></div>
+        </div>
+      </div>
+
+      <div class="detail-card glass">
+        <div class="detail-left">
+          <h2>Vue.js</h2>
+          <p>Vue.js 由尤雨溪创建，是一个用于构建用户界面的渐进式框架。它的核心库只关注视图层，易于上手，同时通过丰富的生态系统（Vue Router、Pinia、Vite）可以支撑大型单页应用。Vue 3 引入了 Composition API，提供了更灵活的代码组织方式和更好的 TypeScript 支持。</p>
+          <div class="tag-row">
+            <span class="tag">响应式数据</span><span class="tag">组件化</span><span class="tag">SFC</span>
+            <span class="tag">Composition API</span><span class="tag">虚拟 DOM</span><span class="tag">渐进式</span>
+          </div>
+        </div>
+        <div class="detail-right">
+          <div class="stat"><div class="stat-label">模板语法</div><div class="stat-value">HTML 模板 + 指令</div></div>
+          <div class="stat"><div class="stat-label">状态管理</div><div class="stat-value">Pinia（官方推荐）</div></div>
+          <div class="stat"><div class="stat-label">路由方案</div><div class="stat-value">Vue Router</div></div>
+          <div class="stat"><div class="stat-label">构建工具</div><div class="stat-value">Vite（官方推荐）</div></div>
+          <div class="stat"><div class="stat-label">文件格式</div><div class="stat-value">.vue 单文件组件（SFC）</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>JS / TS / Vue — 纯前端实现，零依赖</footer>
+  <script src="js/common.js"></script>
+  <script src="js/compare.js"></script>
+</body>
+</html>
